@@ -23,4 +23,6 @@ WHU 本科生在读，正在学习计算机相关知识，资历尚浅，还请�
 
 个人笔记仓库，不定期更新一些学习笔记、CTF题解，以后应该还会考虑写点杂七杂八的教程……
 
+---
+
 ![Duno's Github chart](https://ghchart.rshah.org/DunoDoge)
